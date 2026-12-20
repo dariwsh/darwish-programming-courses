@@ -4,6 +4,8 @@
 
 ### العمليات الحسابية في جافا + - * / % و ++ --
 
+🌐 **[صفحة الدرس على موقع درويش للبرمجة](https://darwishprogramming.web.app/java/15-arithmetic)**
+
 ## هدف الدرس
 
 نستخدم البيانات في الحسابات: الجمع والطرح والضرب والقسمة بالـ Arithmetic Operators في جافا، وليه 10 / 3 بتطلع 3 (وإزاي 10.0 / 3 بتحلها)، ونفهم الـ Modulus % بمثال الشوكولاتة، ونتعرف على ++ و --.
@@ -50,7 +52,8 @@ java code/Arithmetic.java
 ## الروابط
 
 - الفيديو: `[يوضع لاحقًا]`
-- صفحة الدرس على الموقع: `[يوضع لاحقًا]`
+- صفحة الدرس على الموقع: https://darwishprogramming.web.app/java/15-arithmetic
+- [كورس Java كامل على الموقع](https://darwishprogramming.web.app/java)
 - الدرس اللي فات: [14 - User Input](../14-user-input/README.md)
 - الدرس الجاي: [16 - Assign & Compare](../16-assign-compare/README.md)
 - [كل دروس الكورس](../README.md)

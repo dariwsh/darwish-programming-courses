@@ -6,7 +6,7 @@
 
 - **[00 - Course Intro](../00-course-intro/README.md)**: إيه هو الكورس ده، وليه Java، وكل درس ماشي إزاي (واجب، تطبيق عملي، أكواد وملفات PDF)، وإزاي تتعلم البرمجة صح في عصر الـAI.
 - **[01 - Start Here](../01-start-here/README.md)**: يعني إيه Java، والبرنامج بيشتغل إزاي (Compiler و Bytecode و JVM)، والفرق بين JDK و JRE و JVM، و Write Once Run Anywhere، ويعني إيه IDE.
-- **[02 - Install Java & IntelliJ IDEA](../02-install-java-intellij/README.md)**: في الفيديو ده هنسطّب الـ JDK و IntelliJ IDEA خطوة بخطوة، ونكتب أول برنامج Java ونشغّله سوا.
+- **[02 - Install Java & IntelliJ IDEA](../02-install-java-intellij-idea/README.md)**: في الفيديو ده هنسطّب الـ JDK و IntelliJ IDEA خطوة بخطوة، ونكتب أول برنامج Java ونشغّله سوا.
 - **[03 - Java Syntax](../03-java-syntax/README.md)**: شكل أي برنامج Java، وأول برنامج سطر بسطر، والأوامر بتتنفذ بالترتيب، والأقواس والـIndentation، وأشهر أخطاء المبتدئين.
 - **[04 - Output](../04-output/README.md)**: في الدرس ده هنتعلم إزاي نتحكم في الكلام اللي بيظهر على الشاشة في Java: الفرق بين print و println، طباعة الأرقام والنصوص، والـ Escape Characters زي \n و \t و \".
 - **[05 - Comments](../05-comments/README.md)**: يعني إيه Comment، والفرق بين Single-Line و Multi-Line، وإزاي توقف سطر من غير ما تمسحه (Comment Out).

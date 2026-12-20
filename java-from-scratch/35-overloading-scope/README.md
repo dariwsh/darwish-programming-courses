@@ -4,6 +4,8 @@
 
 ### الـ Method Overloading والـ Scope في جافا
 
+🌐 **[صفحة الدرس على موقع درويش للبرمجة](https://darwishprogramming.web.app/java/35-overloading-scope)**
+
 ## هدف الدرس
 
 اسم واحد للـ Method بـ Parameters مختلفة: Overloading للـ add بعدد الـ Parameters (7 و6) وبالـ Data Type (3.5)، وليه تغيير الـ Return Type لوحده مش كفاية، ويعني إيه Scope، والمتغير اللي برّه الـ main والمتغير اللي جوّه الـ Method (cannot find symbol)، والـ Shadowing (1000 بدل 11)، وحل واجب calculate وshowBonus.
@@ -44,7 +46,8 @@ java code/OverloadingAndScope.java
 ## الروابط
 
 - الفيديو: `[يوضع لاحقًا]`
-- صفحة الدرس على الموقع: `[يوضع لاحقًا]`
+- صفحة الدرس على الموقع: https://darwishprogramming.web.app/java/35-overloading-scope
+- [كورس Java كامل على الموقع](https://darwishprogramming.web.app/java)
 - الدرس اللي فات: [34 - Return Values](../34-return-values/README.md)
 - الدرس الجاي: [36 - Project 1 Challenge](../36-project-1-challenge/README.md)
 - [كل دروس الكورس](../README.md)

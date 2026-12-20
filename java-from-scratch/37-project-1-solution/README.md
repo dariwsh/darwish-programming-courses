@@ -4,6 +4,8 @@
 
 ### حل مشروع جافا 01: مدير درجات الطلاب خطوة بخطوة
 
+🌐 **[صفحة الدرس على موقع درويش للبرمجة](https://darwishprogramming.web.app/java/37-project-1-solution)**
+
 ## هدف الدرس
 
 الحل الكامل لمشروع جافا 01 خطوة بخطوة: تسلسل البرنامج من الـ main، وprintGrades بـ for-each، وcalculateTotal (393)، وcalculateAverage مع التحويل لـ double (78.6)، وfindHighest (95) وfindLowest (60) بمقارنة كل درجة. الـ Arrays والـ Loops والـ Methods والـ return شغالين مع بعض.
@@ -41,7 +43,8 @@ java solutions/Main.java
 ## الروابط
 
 - الفيديو: `[يوضع لاحقًا]`
-- صفحة الدرس على الموقع: `[يوضع لاحقًا]`
+- صفحة الدرس على الموقع: https://darwishprogramming.web.app/java/37-project-1-solution
+- [كورس Java كامل على الموقع](https://darwishprogramming.web.app/java)
 - الدرس اللي فات: [36 - Project 1 Challenge](../36-project-1-challenge/README.md)
 - الدرس الجاي: [38 - Project 2 Challenge](../38-project-2-challenge/README.md)
 - [كل دروس الكورس](../README.md)

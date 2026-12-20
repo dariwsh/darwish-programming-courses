@@ -4,6 +4,8 @@
 
 ### التحويل بين الأنواع في جافا Type Casting
 
+🌐 **[صفحة الدرس على موقع درويش للبرمجة](https://darwishprogramming.web.app/java/13-type-casting)**
+
 ## هدف الدرس
 
 إزاي تحوّل double لـ int أو نص لرقم؟ هنفهم الـWidening والـNarrowing، والـCasting في القسمة، و Integer.parseInt.
@@ -51,7 +53,8 @@ java code/Average.java
 ## الروابط
 
 - الفيديو: `[يوضع لاحقًا]`
-- صفحة الدرس على الموقع: `[يوضع لاحقًا]`
+- صفحة الدرس على الموقع: https://darwishprogramming.web.app/java/13-type-casting
+- [كورس Java كامل على الموقع](https://darwishprogramming.web.app/java)
 - الدرس اللي فات: [12 - byte short long](../12-byte-short-long/README.md)
 - الدرس الجاي: [14 - User Input](../14-user-input/README.md)
 - [كل دروس الكورس](../README.md)

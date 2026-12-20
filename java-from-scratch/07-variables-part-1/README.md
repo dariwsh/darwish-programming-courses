@@ -4,6 +4,8 @@
 
 ### المتغيرات في جافا Variables الجزء الأول
 
+🌐 **[صفحة الدرس على موقع درويش للبرمجة](https://darwishprogramming.web.app/java/07-variables-part-1)**
+
 ## هدف الدرس
 
 المتغيرات هي أساس أي برنامج. هنفهم يعني إيه Variable، والـint، وإزاي نعمله ونطبعه ونغيّر قيمته، والفرق بين Declaration و Assignment.
@@ -46,7 +48,8 @@ java code/Variables.java
 ## الروابط
 
 - الفيديو: `[يوضع لاحقًا]`
-- صفحة الدرس على الموقع: `[يوضع لاحقًا]`
+- صفحة الدرس على الموقع: https://darwishprogramming.web.app/java/07-variables-part-1
+- [كورس Java كامل على الموقع](https://darwishprogramming.web.app/java)
 - الدرس اللي فات: [06 - Errors](../06-errors/README.md)
 - الدرس الجاي: [08 - Variables Part 2 (float & double)](../08-variables-part-2-float-double/README.md)
 - [كل دروس الكورس](../README.md)

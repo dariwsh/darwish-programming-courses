@@ -4,6 +4,8 @@
 
 ### تسطيب Java و IntelliJ IDEA وأول برنامج Hello World
 
+🌐 **[صفحة الدرس على موقع درويش للبرمجة](https://darwishprogramming.web.app/java/02-install-java-intellij-idea)**
+
 ## هدف الدرس
 
 في الفيديو ده هنسطّب الـ JDK و IntelliJ IDEA خطوة بخطوة، ونكتب أول برنامج Java ونشغّله سوا.
@@ -45,7 +47,8 @@ java code/Main.java
 ## الروابط
 
 - الفيديو: `[يوضع لاحقًا]`
-- صفحة الدرس على الموقع: `[يوضع لاحقًا]`
+- صفحة الدرس على الموقع: https://darwishprogramming.web.app/java/02-install-java-intellij-idea
+- [كورس Java كامل على الموقع](https://darwishprogramming.web.app/java)
 - الدرس اللي فات: [01 - Start Here](../01-start-here/README.md)
 - الدرس الجاي: [03 - Java Syntax](../03-java-syntax/README.md)
 - [كل دروس الكورس](../README.md)

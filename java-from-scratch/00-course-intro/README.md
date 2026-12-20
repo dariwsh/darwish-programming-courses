@@ -4,6 +4,8 @@
 
 ### مقدمة كورس جافا من الصفر: إزاي تتعلم Java في عصر الـAI
 
+🌐 **[صفحة الدرس على موقع درويش للبرمجة](https://darwishprogramming.web.app/java/00-course-intro)**
+
 ## هدف الدرس
 
 إيه هو الكورس ده، وليه Java، وكل درس ماشي إزاي (واجب، تطبيق عملي، أكواد وملفات PDF)، وإزاي تتعلم البرمجة صح في عصر الـAI.
@@ -32,7 +34,8 @@
 ## الروابط
 
 - الفيديو: `[يوضع لاحقًا]`
-- صفحة الدرس على الموقع: `[يوضع لاحقًا]`
+- صفحة الدرس على الموقع: https://darwishprogramming.web.app/java/00-course-intro
+- [كورس Java كامل على الموقع](https://darwishprogramming.web.app/java)
 - الدرس الجاي: [01 - Start Here](../01-start-here/README.md)
 - [كل دروس الكورس](../README.md)
 

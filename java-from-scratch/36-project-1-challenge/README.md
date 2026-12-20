@@ -4,6 +4,8 @@
 
 ### مشروع جافا 01: مدير درجات الطلاب (التحدي)
 
+🌐 **[صفحة الدرس على موقع درويش للبرمجة](https://darwishprogramming.web.app/java/36-project-1-challenge)**
+
 ## هدف الدرس
 
 أول تحدي عملي بعد أساسيات جافا: مدير درجات الطلاب. ابدأ من int[] grades = {80, 95, 70, 88, 60} واطبع كل الدرجات والمجموع والمتوسط وأعلى وأقل درجة باستخدام Array وMethods وreturn. وقّف الفيديو وحاول تحل بنفسك، والحل كامل في الفيديو الجاي.
@@ -40,7 +42,8 @@ java code/Main.java
 ## الروابط
 
 - الفيديو: `[يوضع لاحقًا]`
-- صفحة الدرس على الموقع: `[يوضع لاحقًا]`
+- صفحة الدرس على الموقع: https://darwishprogramming.web.app/java/36-project-1-challenge
+- [كورس Java كامل على الموقع](https://darwishprogramming.web.app/java)
 - الدرس اللي فات: [35 - Overloading & Scope](../35-overloading-scope/README.md)
 - الدرس الجاي: [37 - Project 1 Solution](../37-project-1-solution/README.md)
 - [كل دروس الكورس](../README.md)

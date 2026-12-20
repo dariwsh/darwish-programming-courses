@@ -4,6 +4,8 @@
 
 ### النوع boolean في جافا: true ولا false
 
+🌐 **[صفحة الدرس على موقع درويش للبرمجة](https://darwishprogramming.web.app/java/10-boolean)**
+
 ## هدف الدرس
 
 النوع boolean: يا true يا false بس، وبحروف صغيرة (Java حساسة للحروف)، وبنستخدمه فين.
@@ -42,7 +44,8 @@ java code/Limits.java
 ## الروابط
 
 - الفيديو: `[يوضع لاحقًا]`
-- صفحة الدرس على الموقع: `[يوضع لاحقًا]`
+- صفحة الدرس على الموقع: https://darwishprogramming.web.app/java/10-boolean
+- [كورس Java كامل على الموقع](https://darwishprogramming.web.app/java)
 - الدرس اللي فات: [09 - char](../09-char/README.md)
 - الدرس الجاي: [11 - String](../11-string/README.md)
 - [كل دروس الكورس](../README.md)

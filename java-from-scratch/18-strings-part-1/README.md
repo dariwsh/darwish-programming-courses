@@ -4,6 +4,8 @@
 
 ### النصوص في جافا String الجزء الأول
 
+🌐 **[صفحة الدرس على موقع درويش للبرمجة](https://darwishprogramming.web.app/java/18-strings-part-1)**
+
 ## هدف الدرس
 
 نخزّن النصوص بالـ String، ونربطها بالـ + (وليه "Age " + 22 + 3 بتطبع Age 223)، والفرق بين String و char، و length() و toUpperCase() و toLowerCase()، وبعدين برنامج الاسم الكامل والواجب.
@@ -52,7 +54,8 @@ java code/Email.java
 ## الروابط
 
 - الفيديو: `[يوضع لاحقًا]`
-- صفحة الدرس على الموقع: `[يوضع لاحقًا]`
+- صفحة الدرس على الموقع: https://darwishprogramming.web.app/java/18-strings-part-1
+- [كورس Java كامل على الموقع](https://darwishprogramming.web.app/java)
 - الدرس اللي فات: [17 - Logical Operators](../17-logical-operators/README.md)
 - الدرس الجاي: [19 - Strings Part 2](../19-strings-part-2/README.md)
 - [كل دروس الكورس](../README.md)

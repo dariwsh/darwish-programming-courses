@@ -4,6 +4,8 @@
 
 ### الإسناد والمقارنة في جافا = += == != > <
 
+🌐 **[صفحة الدرس على موقع درويش للبرمجة](https://darwishprogramming.web.app/java/16-assign-compare)**
+
 ## هدف الدرس
 
 علامة = بتخزّن قيمة، و == بتقارن. هنتعلم الـ Assignment Operators زي += و -= و *= و /= و %=، والـ Comparison Operators زي == و != و > و < و >= و <= اللي دايمًا بتطلّع true أو false، وبعدين نطبّق ببرنامج score.
@@ -51,7 +53,8 @@ java code/Compare.java
 ## الروابط
 
 - الفيديو: `[يوضع لاحقًا]`
-- صفحة الدرس على الموقع: `[يوضع لاحقًا]`
+- صفحة الدرس على الموقع: https://darwishprogramming.web.app/java/16-assign-compare
+- [كورس Java كامل على الموقع](https://darwishprogramming.web.app/java)
 - الدرس اللي فات: [15 - Arithmetic](../15-arithmetic/README.md)
 - الدرس الجاي: [17 - Logical Operators](../17-logical-operators/README.md)
 - [كل دروس الكورس](../README.md)

@@ -4,6 +4,8 @@
 
 ### الـ do while في جافا والفرق بينها وبين while
 
+🌐 **[صفحة الدرس على موقع درويش للبرمجة](https://darwishprogramming.web.app/java/26-do-while)**
+
 ## هدف الدرس
 
 الحلقة اللي بتتنفّذ مرة على الأقل: شكل الـ do while، وإزاي بتتنفّذ خطوة بخطوة، والفرق بينها وبين while جنب بعض، والتحقق من إدخال اليوزر بالـ Scanner، وسؤال سريع، وبعدين حل التلات برامج سطر سطر.
@@ -46,7 +48,8 @@ java code/DoWhileBasics.java
 ## الروابط
 
 - الفيديو: `[يوضع لاحقًا]`
-- صفحة الدرس على الموقع: `[يوضع لاحقًا]`
+- صفحة الدرس على الموقع: https://darwishprogramming.web.app/java/26-do-while
+- [كورس Java كامل على الموقع](https://darwishprogramming.web.app/java)
 - الدرس اللي فات: [25 - while Loop](../25-while-loop/README.md)
 - الدرس الجاي: [27 - Nested Loops, break & continue](../27-nested-loops-break-continue/README.md)
 - [كل دروس الكورس](../README.md)

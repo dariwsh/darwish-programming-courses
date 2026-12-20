@@ -4,6 +4,8 @@
 
 ### switch في جافا: case و break و default
 
+🌐 **[صفحة الدرس على موقع درويش للبرمجة](https://darwishprogramming.web.app/java/23-switch)**
+
 ## هدف الدرس
 
 نختار الكود حسب قيمة واحدة بالـ switch: case و break و default، وإيه اللي بيحصل لو نسينا الـ break (fall through)، وإمتى نستخدم switch وإمتى else if، وبعدين قايمة كافيه وواجب آلة حاسبة.
@@ -48,7 +50,8 @@ java code/Days.java
 ## الروابط
 
 - الفيديو: `[يوضع لاحقًا]`
-- صفحة الدرس على الموقع: `[يوضع لاحقًا]`
+- صفحة الدرس على الموقع: https://darwishprogramming.web.app/java/23-switch
+- [كورس Java كامل على الموقع](https://darwishprogramming.web.app/java)
 - الدرس اللي فات: [22 - else if & Nested if](../22-else-if-nested-if/README.md)
 - الدرس الجاي: [24 - for Loop](../24-for-loop/README.md)
 - [كل دروس الكورس](../README.md)

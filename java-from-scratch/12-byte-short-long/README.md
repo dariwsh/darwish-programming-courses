@@ -4,6 +4,8 @@
 
 ### byte و short و long في جافا: أحجام الأعداد الصحيحة
 
+🌐 **[صفحة الدرس على موقع درويش للبرمجة](https://darwishprogramming.web.app/java/12-byte-short-long)**
+
 ## هدف الدرس
 
 باقي أنواع الأعداد الصحيحة: byte و short و long، ومدى كل نوع، وحرف L في آخر الـlong، وملخص لكل الـData Types.
@@ -42,7 +44,8 @@ java code/Limits.java
 ## الروابط
 
 - الفيديو: `[يوضع لاحقًا]`
-- صفحة الدرس على الموقع: `[يوضع لاحقًا]`
+- صفحة الدرس على الموقع: https://darwishprogramming.web.app/java/12-byte-short-long
+- [كورس Java كامل على الموقع](https://darwishprogramming.web.app/java)
 - الدرس اللي فات: [11 - String](../11-string/README.md)
 - الدرس الجاي: [13 - Type Casting](../13-type-casting/README.md)
 - [كل دروس الكورس](../README.md)

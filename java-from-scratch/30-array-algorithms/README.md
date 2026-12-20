@@ -4,6 +4,8 @@
 
 ### خوارزميات الـ Array في جافا: أكبر رقم وأصغر رقم والمتوسط والبحث
 
+🌐 **[صفحة الدرس على موقع درويش للبرمجة](https://darwishprogramming.web.app/java/30-array-algorithms)**
+
 ## هدف الدرس
 
 حل مشاكل حقيقية بالـ Array: نجيب أكبر وأصغر رقم بالـ loop، والدوال الجاهزة Arrays.stream max و min، والمتوسط مع (double)، والبحث الخطي بالـ boolean والـ break، ومكان جملة Not found، وسؤال سريع، وحل الواجب.
@@ -44,7 +46,8 @@ java code/ArrayAlgorithms.java
 ## الروابط
 
 - الفيديو: `[يوضع لاحقًا]`
-- صفحة الدرس على الموقع: `[يوضع لاحقًا]`
+- صفحة الدرس على الموقع: https://darwishprogramming.web.app/java/30-array-algorithms
+- [كورس Java كامل على الموقع](https://darwishprogramming.web.app/java)
 - الدرس اللي فات: [29 - Loop Through an Array](../29-loop-through-an-array/README.md)
 - الدرس الجاي: [31 - 2D Arrays](../31-2d-arrays/README.md)
 - [كل دروس الكورس](../README.md)

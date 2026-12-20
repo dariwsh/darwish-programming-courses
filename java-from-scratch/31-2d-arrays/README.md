@@ -4,6 +4,8 @@
 
 ### الـ 2D Array في جافا: صفوف وأعمدة والـ Nested Loops
 
+🌐 **[صفحة الدرس على موقع درويش للبرمجة](https://darwishprogramming.web.app/java/31-2d-arrays)**
+
 ## هدف الدرس
 
 خزّن جدول كامل في متغير واحد: يعني إيه 2D Array، وإنشاء int[][]، والوصول لعنصر بـ grades[row][col]، وطباعة كل حاجة بالـ Nested Loops، والغلطة الشائعة col < grades.length بدل grades[row].length، وسؤال سريع، وحل الواجب.
@@ -43,7 +45,8 @@ java code/TwoDArrays.java
 ## الروابط
 
 - الفيديو: `[يوضع لاحقًا]`
-- صفحة الدرس على الموقع: `[يوضع لاحقًا]`
+- صفحة الدرس على الموقع: https://darwishprogramming.web.app/java/31-2d-arrays
+- [كورس Java كامل على الموقع](https://darwishprogramming.web.app/java)
 - الدرس اللي فات: [30 - Array Algorithms](../30-array-algorithms/README.md)
 - الدرس الجاي: [32 - Methods](../32-methods/README.md)
 - [كل دروس الكورس](../README.md)

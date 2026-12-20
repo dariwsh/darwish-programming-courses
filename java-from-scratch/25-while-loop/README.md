@@ -4,6 +4,8 @@
 
 ### الـ while loop في جافا وإزاي تتجنّب الـ Infinite Loop
 
+🌐 **[صفحة الدرس على موقع درويش للبرمجة](https://darwishprogramming.web.app/java/25-while-loop)**
+
 ## هدف الدرس
 
 كرّر الكود طالما الشرط صحيح: شكل الـ while loop، ومثال لعبة فيها 3 محاولات، وإيه اللي بيحصل لو نسيت i++ (Infinite Loop)، وسؤال سريع، وبعدين حل الواجب سطر سطر على الشاشة.
@@ -47,7 +49,8 @@ java code/Counter.java
 ## الروابط
 
 - الفيديو: `[يوضع لاحقًا]`
-- صفحة الدرس على الموقع: `[يوضع لاحقًا]`
+- صفحة الدرس على الموقع: https://darwishprogramming.web.app/java/25-while-loop
+- [كورس Java كامل على الموقع](https://darwishprogramming.web.app/java)
 - الدرس اللي فات: [24 - for Loop](../24-for-loop/README.md)
 - الدرس الجاي: [26 - do while](../26-do-while/README.md)
 - [كل دروس الكورس](../README.md)

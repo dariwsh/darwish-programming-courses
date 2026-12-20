@@ -4,6 +4,8 @@
 
 ### الـ Methods في جافا: اكتب الكود مرة واستدعيه كتير
 
+🌐 **[صفحة الدرس على موقع درويش للبرمجة](https://darwishprogramming.web.app/java/32-methods)**
+
 ## هدف الدرس
 
 بطّل تكرر نفس الكود: يعني إيه Function (مثال مكنة القهوة)، والفرق بين Function وMethod في جافا، وكتابة أول Method اسمها sayHello، واستدعاءها مرة وكذا مرة، وليه التعريف لوحده مش كفاية من غير استدعاء، وأجزاء static void sayHello()، وMethod تانية welcome، وحل الواجب.
@@ -42,7 +44,8 @@ java code/Methods.java
 ## الروابط
 
 - الفيديو: `[يوضع لاحقًا]`
-- صفحة الدرس على الموقع: `[يوضع لاحقًا]`
+- صفحة الدرس على الموقع: https://darwishprogramming.web.app/java/32-methods
+- [كورس Java كامل على الموقع](https://darwishprogramming.web.app/java)
 - الدرس اللي فات: [31 - 2D Arrays](../31-2d-arrays/README.md)
 - الدرس الجاي: [33 - Parameters](../33-parameters/README.md)
 - [كل دروس الكورس](../README.md)

@@ -4,6 +4,8 @@
 
 ### إزاي تلف على عناصر الـ Array في جافا بالـ for والـ for each
 
+🌐 **[صفحة الدرس على موقع درويش للبرمجة](https://darwishprogramming.web.app/java/29-loop-through-an-array)**
+
 ## هدف الدرس
 
 اطبع كل العناصر من غير ما تكتب println كذا مرة: الـ for loop مع الـ length، وليه < مش <=، وطباعة الأسماء بأرقامها، وجمع الدرجات، والـ for each، والبدء من index 1، وحل الواجب.
@@ -43,7 +45,8 @@ java code/LoopThroughArray.java
 ## الروابط
 
 - الفيديو: `[يوضع لاحقًا]`
-- صفحة الدرس على الموقع: `[يوضع لاحقًا]`
+- صفحة الدرس على الموقع: https://darwishprogramming.web.app/java/29-loop-through-an-array
+- [كورس Java كامل على الموقع](https://darwishprogramming.web.app/java)
 - الدرس اللي فات: [28 - Arrays](../28-arrays/README.md)
 - الدرس الجاي: [30 - Array Algorithms](../30-array-algorithms/README.md)
 - [كل دروس الكورس](../README.md)

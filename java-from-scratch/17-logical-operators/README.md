@@ -4,6 +4,8 @@
 
 ### العمليات المنطقية في جافا && || !
 
+🌐 **[صفحة الدرس على موقع درويش للبرمجة](https://darwishprogramming.web.app/java/17-logical-operators)**
+
 ## هدف الدرس
 
 نربط أكتر من شرط مع بعض بالـ AND (&&) والـ OR (||) والـ NOT (!): جدول الحقيقة، وإزاي نستخدمهم مع عمليات المقارنة زي age >= 18 && age <= 30، وبعدين نطبّق بـ hasID و hasTicket وواجب hasLicense.
@@ -50,7 +52,8 @@ java code/Club.java
 ## الروابط
 
 - الفيديو: `[يوضع لاحقًا]`
-- صفحة الدرس على الموقع: `[يوضع لاحقًا]`
+- صفحة الدرس على الموقع: https://darwishprogramming.web.app/java/17-logical-operators
+- [كورس Java كامل على الموقع](https://darwishprogramming.web.app/java)
 - الدرس اللي فات: [16 - Assign & Compare](../16-assign-compare/README.md)
 - الدرس الجاي: [18 - Strings Part 1](../18-strings-part-1/README.md)
 - [كل دروس الكورس](../README.md)

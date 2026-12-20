@@ -4,6 +4,8 @@
 
 ### الشروط في جافا if و else
 
+🌐 **[صفحة الدرس على موقع درويش للبرمجة](https://darwishprogramming.web.app/java/21-if-else)**
+
 ## هدف الدرس
 
 البرنامج بيبدأ ياخد قرارات: if و else، وإزاي البرنامج بيفكر بـ true و false، والفرق بين = و ==، وأشهر أخطاء المبتدئين، وبعدين برنامج ناجح ولا راسب وواجب زوجي ولا فردي.
@@ -54,7 +56,8 @@ java code/Decide.java
 ## الروابط
 
 - الفيديو: `[يوضع لاحقًا]`
-- صفحة الدرس على الموقع: `[يوضع لاحقًا]`
+- صفحة الدرس على الموقع: https://darwishprogramming.web.app/java/21-if-else
+- [كورس Java كامل على الموقع](https://darwishprogramming.web.app/java)
 - الدرس اللي فات: [20 - Math](../20-math/README.md)
 - الدرس الجاي: [22 - else if & Nested if](../22-else-if-nested-if/README.md)
 - [كل دروس الكورس](../README.md)

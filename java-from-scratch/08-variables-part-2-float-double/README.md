@@ -4,6 +4,8 @@
 
 ### الأرقام العشرية في جافا float و double | المتغيرات الجزء التاني
 
+🌐 **[صفحة الدرس على موقع درويش للبرمجة](https://darwishprogramming.web.app/java/08-variables-part-2-float-double)**
+
 ## هدف الدرس
 
 ليه محتاجين أرقام عشرية، ويعني إيه Data Types، والفرق بين float و double، وإمتى تستخدم كل واحد.
@@ -47,7 +49,8 @@ java code/Constants.java
 ## الروابط
 
 - الفيديو: `[يوضع لاحقًا]`
-- صفحة الدرس على الموقع: `[يوضع لاحقًا]`
+- صفحة الدرس على الموقع: https://darwishprogramming.web.app/java/08-variables-part-2-float-double
+- [كورس Java كامل على الموقع](https://darwishprogramming.web.app/java)
 - الدرس اللي فات: [07 - Variables Part 1](../07-variables-part-1/README.md)
 - الدرس الجاي: [09 - char](../09-char/README.md)
 - [كل دروس الكورس](../README.md)

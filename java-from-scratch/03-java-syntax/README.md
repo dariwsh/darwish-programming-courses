@@ -4,6 +4,8 @@
 
 ### قواعد كتابة الكود في جافا Java Syntax: أول برنامج سطر بسطر
 
+🌐 **[صفحة الدرس على موقع درويش للبرمجة](https://darwishprogramming.web.app/java/03-java-syntax)**
+
 ## هدف الدرس
 
 شكل أي برنامج Java، وأول برنامج سطر بسطر، والأوامر بتتنفذ بالترتيب، والأقواس والـIndentation، وأشهر أخطاء المبتدئين.
@@ -48,8 +50,9 @@ java code/Main.java
 ## الروابط
 
 - الفيديو: `[يوضع لاحقًا]`
-- صفحة الدرس على الموقع: `[يوضع لاحقًا]`
-- الدرس اللي فات: [02 - Install Java & IntelliJ IDEA](../02-install-java-intellij/README.md)
+- صفحة الدرس على الموقع: https://darwishprogramming.web.app/java/03-java-syntax
+- [كورس Java كامل على الموقع](https://darwishprogramming.web.app/java)
+- الدرس اللي فات: [02 - Install Java & IntelliJ IDEA](../02-install-java-intellij-idea/README.md)
 - الدرس الجاي: [04 - Output](../04-output/README.md)
 - [كل دروس الكورس](../README.md)
 

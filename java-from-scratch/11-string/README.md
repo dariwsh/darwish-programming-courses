@@ -4,6 +4,8 @@
 
 ### النوع String في جافا: تخزين النصوص والفرق بينه وبين char
 
+🌐 **[صفحة الدرس على موقع درويش للبرمجة](https://darwishprogramming.web.app/java/11-string)**
+
 ## هدف الدرس
 
 النوع String: تخزين النصوص بين double quotes، والفرق بين char و String، وليه String بيبدأ بـS كابيتال، وطباعة النصوص.
@@ -43,7 +45,8 @@ java code/Limits.java
 ## الروابط
 
 - الفيديو: `[يوضع لاحقًا]`
-- صفحة الدرس على الموقع: `[يوضع لاحقًا]`
+- صفحة الدرس على الموقع: https://darwishprogramming.web.app/java/11-string
+- [كورس Java كامل على الموقع](https://darwishprogramming.web.app/java)
 - الدرس اللي فات: [10 - boolean](../10-boolean/README.md)
 - الدرس الجاي: [12 - byte short long](../12-byte-short-long/README.md)
 - [كل دروس الكورس](../README.md)

@@ -4,6 +4,8 @@
 
 ### الفرق بين print و println و Escape Characters | الطباعة في جافا
 
+🌐 **[صفحة الدرس على موقع درويش للبرمجة](https://darwishprogramming.web.app/java/04-output)**
+
 ## هدف الدرس
 
 في الدرس ده هنتعلم إزاي نتحكم في الكلام اللي بيظهر على الشاشة في Java: الفرق بين print و println، طباعة الأرقام والنصوص، والـ Escape Characters زي \n و \t و \".
@@ -43,7 +45,8 @@ java code/Escape.java
 ## الروابط
 
 - الفيديو: `[يوضع لاحقًا]`
-- صفحة الدرس على الموقع: `[يوضع لاحقًا]`
+- صفحة الدرس على الموقع: https://darwishprogramming.web.app/java/04-output
+- [كورس Java كامل على الموقع](https://darwishprogramming.web.app/java)
 - الدرس اللي فات: [03 - Java Syntax](../03-java-syntax/README.md)
 - الدرس الجاي: [05 - Comments](../05-comments/README.md)
 - [كل دروس الكورس](../README.md)

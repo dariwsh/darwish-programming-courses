@@ -4,6 +4,8 @@
 
 ### الـ Arrays في جافا من الصفر: index و length
 
+🌐 **[صفحة الدرس على موقع درويش للبرمجة](https://darwishprogramming.web.app/java/28-arrays)**
+
 ## هدف الدرس
 
 خزّن قيم كتير تحت اسم واحد: يعني إيه Array (صناديق مترقّمة)، وإزاي ننشئها، وليه الـ index بيبدأ من 0، وتعديل قيمة، والـ length، وغلطة ArrayIndexOutOfBoundsException، وبعدين حل الواجب في IntelliJ.
@@ -49,7 +51,8 @@ java code/ArraysBasics.java
 ## الروابط
 
 - الفيديو: `[يوضع لاحقًا]`
-- صفحة الدرس على الموقع: `[يوضع لاحقًا]`
+- صفحة الدرس على الموقع: https://darwishprogramming.web.app/java/28-arrays
+- [كورس Java كامل على الموقع](https://darwishprogramming.web.app/java)
 - الدرس اللي فات: [27 - Nested Loops, break & continue](../27-nested-loops-break-continue/README.md)
 - الدرس الجاي: [29 - Loop Through an Array](../29-loop-through-an-array/README.md)
 - [كل دروس الكورس](../README.md)

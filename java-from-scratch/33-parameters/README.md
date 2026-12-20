@@ -4,6 +4,8 @@
 
 ### الـ Parameters في جافا: خلي الـ Method تستقبل بيانات
 
+🌐 **[صفحة الدرس على موقع درويش للبرمجة](https://darwishprogramming.web.app/java/33-parameters)**
+
 ## هدف الدرس
 
 خلّي نفس الـ Method تشتغل ببيانات مختلفة: يعني إيه Parameter، وgreet(String name)، واتنين Parameters وليه الترتيب مهم، وPrintSum وPrintSub بالأرقام، وإزاي نتجنب القسمة على صفر بالـ if، والفرق بين Parameter وArgument، وحل واجب calculateTotal.
@@ -42,7 +44,8 @@ java code/Parameters.java
 ## الروابط
 
 - الفيديو: `[يوضع لاحقًا]`
-- صفحة الدرس على الموقع: `[يوضع لاحقًا]`
+- صفحة الدرس على الموقع: https://darwishprogramming.web.app/java/33-parameters
+- [كورس Java كامل على الموقع](https://darwishprogramming.web.app/java)
 - الدرس اللي فات: [32 - Methods](../32-methods/README.md)
 - الدرس الجاي: [34 - Return Values](../34-return-values/README.md)
 - [كل دروس الكورس](../README.md)

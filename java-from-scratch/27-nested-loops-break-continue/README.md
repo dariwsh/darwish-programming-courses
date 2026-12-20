@@ -4,6 +4,8 @@
 
 ### الـ Nested Loops والـ break والـ continue في جافا
 
+🌐 **[صفحة الدرس على موقع درويش للبرمجة](https://darwishprogramming.web.app/java/27-nested-loops-break-continue)**
+
 ## هدف الدرس
 
 لوب جوه لوب: مثال الطلاب والاختبارات خطوة بخطوة، وإزاي الـ break بتوقف اللوب (وخدعة مشهورة في الامتحانات)، وإزاي الـ continue بتتخطّى لفة، وبعدين تطبيق الأيام والمهام اللي بيستخدم التلاتة، وحل الواجب.
@@ -53,7 +55,8 @@ java code/BreakContinue.java
 ## الروابط
 
 - الفيديو: `[يوضع لاحقًا]`
-- صفحة الدرس على الموقع: `[يوضع لاحقًا]`
+- صفحة الدرس على الموقع: https://darwishprogramming.web.app/java/27-nested-loops-break-continue
+- [كورس Java كامل على الموقع](https://darwishprogramming.web.app/java)
 - الدرس اللي فات: [26 - do while](../26-do-while/README.md)
 - الدرس الجاي: [28 - Arrays](../28-arrays/README.md)
 - [كل دروس الكورس](../README.md)

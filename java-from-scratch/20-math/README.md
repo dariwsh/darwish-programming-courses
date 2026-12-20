@@ -4,6 +4,8 @@
 
 ### كلاس Math في جافا: الجذر والأُس والتقريب والأرقام العشوائية
 
+🌐 **[صفحة الدرس على موقع درويش للبرمجة](https://darwishprogramming.web.app/java/20-math)**
+
 ## هدف الدرس
 
 العمليات الرياضية الجاهزة في جافا: Math.max و min و abs و sqrt و pow (وليه ^ مش أُس)، والفرق بين round و ceil و floor، وأرقام عشوائية من 1 لـ 10، و Math.PI، وبعدين واجب حساب الوتر وسؤال Bonus للجذر التكعيبي.
@@ -52,7 +54,8 @@ java code/Dice.java
 ## الروابط
 
 - الفيديو: `[يوضع لاحقًا]`
-- صفحة الدرس على الموقع: `[يوضع لاحقًا]`
+- صفحة الدرس على الموقع: https://darwishprogramming.web.app/java/20-math
+- [كورس Java كامل على الموقع](https://darwishprogramming.web.app/java)
 - الدرس اللي فات: [19 - Strings Part 2](../19-strings-part-2/README.md)
 - الدرس الجاي: [21 - if else](../21-if-else/README.md)
 - [كل دروس الكورس](../README.md)

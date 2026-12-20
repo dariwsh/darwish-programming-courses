@@ -4,6 +4,8 @@
 
 ### مشروع جافا 02: برنامج إدارة المصاريف الشخصية (التحدي)
 
+🌐 **[صفحة الدرس على موقع درويش للبرمجة](https://darwishprogramming.web.app/java/38-project-2-challenge)**
+
 ## هدف الدرس
 
 تاني تحدي عملي في جافا: برنامج إدارة المصاريف الشخصية في الـ Console بقائمة 4 اختيارات (إضافة مصروف، عرض المصاريف، الإحصائيات، خروج). هتشوف تجربتين تشغيل حقيقيين والنواتج المطلوبة (الإجمالي والمتوسط والأعلى والأقل وعدد المصاريف)، وتلميح للـ main (Scanner وdouble[] expenses وcount وdo-while)، وبعدين وقّف الفيديو ونفّذه بنفسك. الحل كامل في الفيديو الجاي.
@@ -41,7 +43,8 @@ java code/Main.java
 ## الروابط
 
 - الفيديو: `[يوضع لاحقًا]`
-- صفحة الدرس على الموقع: `[يوضع لاحقًا]`
+- صفحة الدرس على الموقع: https://darwishprogramming.web.app/java/38-project-2-challenge
+- [كورس Java كامل على الموقع](https://darwishprogramming.web.app/java)
 - الدرس اللي فات: [37 - Project 1 Solution](../37-project-1-solution/README.md)
 - الدرس الجاي: [39 - Project 2 Solution](../39-project-2-solution/README.md)
 - [كل دروس الكورس](../README.md)

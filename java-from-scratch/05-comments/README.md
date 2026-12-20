@@ -4,6 +4,8 @@
 
 ### الـComments في جافا: سطر واحد وأكتر من سطر و Comment Out
 
+🌐 **[صفحة الدرس على موقع درويش للبرمجة](https://darwishprogramming.web.app/java/05-comments)**
+
 ## هدف الدرس
 
 يعني إيه Comment، والفرق بين Single-Line و Multi-Line، وإزاي توقف سطر من غير ما تمسحه (Comment Out).
@@ -45,7 +47,8 @@ java code/Comments.java
 ## الروابط
 
 - الفيديو: `[يوضع لاحقًا]`
-- صفحة الدرس على الموقع: `[يوضع لاحقًا]`
+- صفحة الدرس على الموقع: https://darwishprogramming.web.app/java/05-comments
+- [كورس Java كامل على الموقع](https://darwishprogramming.web.app/java)
 - الدرس اللي فات: [04 - Output](../04-output/README.md)
 - الدرس الجاي: [06 - Errors](../06-errors/README.md)
 - [كل دروس الكورس](../README.md)

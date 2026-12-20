@@ -4,6 +4,8 @@
 
 ### else if و Nested if والـ Ternary في جافا
 
+🌐 **[صفحة الدرس على موقع درويش للبرمجة](https://darwishprogramming.web.app/java/22-else-if-nested-if)**
+
 ## هدف الدرس
 
 نتعامل مع أكتر من احتمال بالـ else if (وليه ترتيب الشروط مهم)، ونحط if جوّه if بالـ nested if، ونكتب قرارات قصيرة بالـ ternary operator، وبعدين برنامج التقدير وواجب خصم المتجر.
@@ -55,7 +57,8 @@ java code/Grades.java
 ## الروابط
 
 - الفيديو: `[يوضع لاحقًا]`
-- صفحة الدرس على الموقع: `[يوضع لاحقًا]`
+- صفحة الدرس على الموقع: https://darwishprogramming.web.app/java/22-else-if-nested-if
+- [كورس Java كامل على الموقع](https://darwishprogramming.web.app/java)
 - الدرس اللي فات: [21 - if else](../21-if-else/README.md)
 - الدرس الجاي: [23 - switch](../23-switch/README.md)
 - [كل دروس الكورس](../README.md)

@@ -4,6 +4,8 @@
 
 ### النوع char في جافا: تخزين حرف واحد
 
+🌐 **[صفحة الدرس على موقع درويش للبرمجة](https://darwishprogramming.web.app/java/09-char)**
+
 ## هدف الدرس
 
 النوع char: حرف واحد بين single quotes، حروف وأرقام ورموز، وإزاي نغيّره ونطبعه.
@@ -43,7 +45,8 @@ java code/Limits.java
 ## الروابط
 
 - الفيديو: `[يوضع لاحقًا]`
-- صفحة الدرس على الموقع: `[يوضع لاحقًا]`
+- صفحة الدرس على الموقع: https://darwishprogramming.web.app/java/09-char
+- [كورس Java كامل على الموقع](https://darwishprogramming.web.app/java)
 - الدرس اللي فات: [08 - Variables Part 2 (float & double)](../08-variables-part-2-float-double/README.md)
 - الدرس الجاي: [10 - boolean](../10-boolean/README.md)
 - [كل دروس الكورس](../README.md)

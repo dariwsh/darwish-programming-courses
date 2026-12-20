@@ -4,6 +4,8 @@
 
 ### الـ Return Values في جافا: الـ Method ترجّعلك النتيجة
 
+🌐 **[صفحة الدرس على موقع درويش للبرمجة](https://darwishprogramming.web.app/java/34-return-values)**
+
 ## هدف الدرس
 
 خلّي الـ Method ترجّعلك النتيجة بدل ما تطبعها: الفرق بين void وreturn، وتحويل printSum من void لـ int، وليه الاستدعاء لوحده ما بيطبعش حاجة، وتخزين النتيجة في متغير، واستخدامها مباشرة في الطباعة وفي عملية تانية (523)، وإنهاء الـ Method بدري بـ return; في checkNumber، وحل واجب calculateArea.
@@ -42,7 +44,8 @@ java code/ReturnValues.java
 ## الروابط
 
 - الفيديو: `[يوضع لاحقًا]`
-- صفحة الدرس على الموقع: `[يوضع لاحقًا]`
+- صفحة الدرس على الموقع: https://darwishprogramming.web.app/java/34-return-values
+- [كورس Java كامل على الموقع](https://darwishprogramming.web.app/java)
 - الدرس اللي فات: [33 - Parameters](../33-parameters/README.md)
 - الدرس الجاي: [35 - Overloading & Scope](../35-overloading-scope/README.md)
 - [كل دروس الكورس](../README.md)

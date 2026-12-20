@@ -4,6 +4,8 @@
 
 ### الـ for loop في جافا خطوة بخطوة
 
+🌐 **[صفحة الدرس على موقع درويش للبرمجة](https://darwishprogramming.web.app/java/24-for-loop)**
+
 ## هدف الدرس
 
 بطّل تكتب نفس السطر كذا مرة: يعني إيه Loop، والأجزاء التلاتة للـ for loop (البداية والشرط والتحديث)، وإزاي بتتنفّذ خطوة بخطوة، وسؤال سريع، وغلطة < و <=، وبعدين العدّ التصاعدي والتنازلي.
@@ -50,7 +52,8 @@ java code/ForBasics.java
 ## الروابط
 
 - الفيديو: `[يوضع لاحقًا]`
-- صفحة الدرس على الموقع: `[يوضع لاحقًا]`
+- صفحة الدرس على الموقع: https://darwishprogramming.web.app/java/24-for-loop
+- [كورس Java كامل على الموقع](https://darwishprogramming.web.app/java)
 - الدرس اللي فات: [23 - switch](../23-switch/README.md)
 - الدرس الجاي: [25 - while Loop](../25-while-loop/README.md)
 - [كل دروس الكورس](../README.md)

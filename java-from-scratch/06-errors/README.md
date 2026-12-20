@@ -4,6 +4,8 @@
 
 ### الأخطاء في جافا: Compile و Runtime و Logic Errors
 
+🌐 **[صفحة الدرس على موقع درويش للبرمجة](https://darwishprogramming.web.app/java/06-errors)**
+
 ## هدف الدرس
 
 الغلط شيء طبيعي. أنواع الأخطاء التلاتة في Java (Compile و Runtime و Logic)، وإزاي تقرا رسالة الغلط وتصلّحه.
@@ -49,7 +51,8 @@ java solutions/FixMe.java
 ## الروابط
 
 - الفيديو: `[يوضع لاحقًا]`
-- صفحة الدرس على الموقع: `[يوضع لاحقًا]`
+- صفحة الدرس على الموقع: https://darwishprogramming.web.app/java/06-errors
+- [كورس Java كامل على الموقع](https://darwishprogramming.web.app/java)
 - الدرس اللي فات: [05 - Comments](../05-comments/README.md)
 - الدرس الجاي: [07 - Variables Part 1](../07-variables-part-1/README.md)
 - [كل دروس الكورس](../README.md)

@@ -4,6 +4,8 @@
 
 ### النصوص في جافا String الجزء الثاني: charAt و indexOf و substring و equals
 
+🌐 **[صفحة الدرس على موقع درويش للبرمجة](https://darwishprogramming.web.app/java/19-strings-part-2)**
+
 ## هدف الدرس
 
 نتعامل مع النصوص بشكل عملي: charAt والـ index اللي بيبدأ من صفر، و contains و startsWith و endsWith، و indexOf و lastIndexOf، و substring و replace و trim و isEmpty، و equals بدل ==، و equalsIgnoreCase، وليه الـ String اسمه Immutable.
@@ -56,7 +58,8 @@ java code/Receipt.java
 ## الروابط
 
 - الفيديو: `[يوضع لاحقًا]`
-- صفحة الدرس على الموقع: `[يوضع لاحقًا]`
+- صفحة الدرس على الموقع: https://darwishprogramming.web.app/java/19-strings-part-2
+- [كورس Java كامل على الموقع](https://darwishprogramming.web.app/java)
 - الدرس اللي فات: [18 - Strings Part 1](../18-strings-part-1/README.md)
 - الدرس الجاي: [20 - Math](../20-math/README.md)
 - [كل دروس الكورس](../README.md)
