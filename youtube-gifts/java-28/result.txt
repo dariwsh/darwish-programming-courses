@@ -1,0 +1,19 @@
+--- run 1
+10M Point objects -> heap used: 269 MB
+Point[x=9999999, y=9999999]
+10M Point objects -> heap used: 192 MB
+Point[x=9999999, y=9999999]
+--- run 2
+10M Point objects -> heap used: 269 MB
+Point[x=9999999, y=9999999]
+10M Point objects -> heap used: 192 MB
+Point[x=9999999, y=9999999]
+--- run 3
+10M Point objects -> heap used: 269 MB
+Point[x=9999999, y=9999999]
+10M Point objects -> heap used: 192 MB
+Point[x=9999999, y=9999999]
+1 == 1       -> true
+1996 == 1996 -> false
+equals       -> true
+openjdk version "25.0.4.1" 2026-08-18 LTS

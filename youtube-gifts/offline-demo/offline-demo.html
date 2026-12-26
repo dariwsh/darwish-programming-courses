@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>صفحة شغالة من غير إنترنت</title>
+<style>
+  :root{--bg:#F6F7F5;--card:#fff;--ink:#121212;--muted:#5E625F;--em:#10B981;--emt:#047857;--line:#E3E6E2}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{min-height:100vh;display:flex;align-items:center;justify-content:center;background:var(--bg);color:var(--ink);font-family:system-ui,"Segoe UI",Tahoma,Arial,sans-serif;padding:24px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:22px;box-shadow:0 20px 50px -20px rgba(0,0,0,.25);max-width:560px;width:100%;padding:36px 32px;text-align:center}
+  .tag{display:inline-block;padding:6px 14px;border-radius:999px;background:#E3F5EC;color:var(--emt);font-weight:700;font-size:14px;direction:ltr}
+  h1{font-size:30px;margin:18px 0 10px}
+  p{color:var(--muted);line-height:1.8;font-size:17px}
+  #msg{margin:24px 0 8px;font-size:20px;font-weight:700;min-height:32px}
+  .row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+  button{font:inherit;font-size:17px;font-weight:700;padding:12px 22px;border-radius:14px;border:0;cursor:pointer;background:var(--ink);color:#fff;transition:transform .15s}
+  button.alt{background:#fff;color:var(--ink);border:2px solid var(--line)}
+  button:active{transform:scale(.96)}
+  #count{font-size:56px;font-weight:800;color:var(--emt);margin-top:18px;font-family:ui-monospace,Consolas,monospace}
+  small{display:block;margin-top:22px;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+  <main class="card">
+    <span class="tag">Local HTML File · No Internet Required</span>
+    <h1>أهلًا! الصفحة دي شغالة من غير إنترنت</h1>
+    <p>الملف ده محفوظ على جهازك، وجواه كل اللي المتصفح محتاجه: الـ HTML والـ CSS والـ JavaScript.<br>افصل النت وافتحه.. وجرّب الزراير.</p>
+    <div id="msg">اضغط على الزرار 👇</div>
+    <div class="row">
+      <button id="change">غيّر الكلام</button>
+      <button id="plus" class="alt">+1 للعداد</button>
+    </div>
+    <div id="count">0</div>
+    <small>هدية من قناة Ahmed Darwish · Darwish Programming</small>
+  </main>
+<script>
+  const msgs=["الزرار اشتغل من غير إنترنت ✅","كل ده بيحصل على جهازك 💻","مفيش سيرفر في النص 😉","جرّب تاني!"];
+  let i=0,c=0;
+  document.getElementById('change').onclick=()=>{document.getElementById('msg').textContent=msgs[i++%msgs.length]};
+  document.getElementById('plus').onclick=()=>{document.getElementById('count').textContent=++c};
+</script>
+</body>
+</html>
